@@ -1,0 +1,1 @@
+This page contains information for PyCon India 2019 devsprint attendees considering to contribute to Camelot & Excalibur.
