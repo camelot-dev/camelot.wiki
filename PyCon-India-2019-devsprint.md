@@ -16,4 +16,4 @@ This page contains information for PyCon India 2019 devsprint attendees consider
 
 - Work on identified issues / enhancements
 - ???
-- Release `0.7.4`
+- Release Camelot `0.7.4`
