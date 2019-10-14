@@ -7,7 +7,7 @@ This page contains information for PyCon India 2019 devsprint attendees consider
 
 **Day 1**:
 
-- Clone the GitHub repo: `git clone git@github.com:camelot-dev/camelot
+- Clone the GitHub repo: `git clone git@github.com:camelot-dev/camelot`
 - Solve issues labeled "good first issue" to get a hang of git and GitHub
 - Set up development environment
 - Use Camelot & Excalibur on test PDFs or PDFs available in the wild
