@@ -1,5 +1,12 @@
 This page contains information for PyCon India 2019 devsprint attendees considering to contribute to Camelot & Excalibur.
 
+### Resources
+
+- [Contributor's Guide](https://camelot-py.readthedocs.io/en/master/dev/contributing.html)
+- [Gitter](https://gitter.im/camelot-dev/Lobby)
+- [Camelot issue tracker](https://github.com/camelot-dev/camelot/issues)
+- [Excalibur issue tracker](https://github.com/camelot-dev/excalibur/issues)
+
 ### Devsprint plan
 
 **Day 1**:
@@ -21,11 +28,6 @@ Deep dive:
 - Release Camelot `0.7.4`
 
 ---
-
-**Resources**:
-
-- [Contributor's Guide](https://camelot-py.readthedocs.io/en/master/dev/contributing.html)
-- [Gitter](https://gitter.im/camelot-dev/Lobby)
 
 **Note**:
 
